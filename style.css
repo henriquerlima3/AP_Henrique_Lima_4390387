@@ -1,0 +1,210 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul li {
+    margin: 0 15px;
+}
+
+.menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+.menu ul li a:hover {
+    color: #a0c4ff;
+}
+
+/*Conteúdo principal*/
+main {
+    padding-top: 80px;
+}
+
+.conteudo-pagina {
+    max-width: 960px;
+    margin: 40px auto; 
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.conteudo-pagina h1 {
+    margin-bottom: 8px;
+    color: #333;
+    border-bottom: 2px solid #a0c4ff;
+    padding-bottom: 4px;
+}
+
+.conteudo-pagina p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 1em;
+}
+
+/*remover o recuo do primeiro parágrafo após um título */
+.conteudo-pagina h1 + p,
+.conteudo-pagina h2 + p {
+    text-indent: 0;
+}
+
+/*recuo em parágrafos com a classe "com-recuo" */
+.conteudo-pagina p.com-recuo {
+    text-indent: 2em;
+}
+
+.conteudo-pagina h2 {
+    text-align: left;
+    color: #333;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 4px;
+}
+
+.conteudo-pagina ul {
+    padding-left: 50px;
+    list-style-position: outside;
+}
+
+.conteudo-pagina li {
+    margin-bottom: 8px;
+}
+
+.conteudo-pagina .lista-compacta li {
+    margin-bottom: 1px;
+}
+
+.pagina-inicial {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.pagina-inicial h1 {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    border-bottom: none;
+}
+
+.links-iniciais a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 12px 25px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.links-iniciais a:hover {
+    background-color: #555;
+    transform: translateY(-2px);
+}
+
+.identificacao-aluno {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 700px;
+    margin-top: 30px;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: -5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+form button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+.projeto {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.link-botao {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.link-botao:hover {
+    background-color: #555;
+}
